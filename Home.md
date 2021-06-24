@@ -16,10 +16,11 @@ $HOME/.tcactl/config.yaml
 defaultcloud: default
 # The same for a cluster.  For example, if we need to use default K8s tenant cluster edge.
 defaultcluster: edge
-# When we deploy - instantiate what node pool to use for the case if client doesn't indicate explicitly
+# When we deploy - instantiate what node pool to use for the case if the client doesn't indicate explicitly
 defaultnodepool: default
 license: apache
 output: default
+defaultreponame: https://my.harbor.com/chartrepo/library
 stderrthreshold: INFO
 tca-endpoint: https://tca_ip_or_fqdn
 tca-password: VMware1!
